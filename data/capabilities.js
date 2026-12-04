@@ -1,0 +1,38 @@
+export const plantData = {
+  hanoi: {
+    tag: 'HQ // ĐẦU NÃO HÀ NỘI',
+    title: 'Trung tâm Điều hành MES/ERP, Thiết kế R&D & Kiểm soát Chuỗi cung ứng',
+    cert: 'ISO 9001:2015 • IATF 16949',
+    scale: 'Văn phòng Kỹ thuật & Trung tâm MES tại Hà Nội',
+    scope: 'Tiếp nhận RFQ, thiết kế CAD/CAM & điều phối 3 nhà máy',
+    std: 'PPAP Lv.3, APQP, Truy xuất ERP/QR 10 năm',
+    output: '120+ Đối tác FDI • Báo giá 24h',
+  },
+  bacninh: {
+    tag: 'PLANT 01 // KCN QUẾ VÕ, BẮC NINH',
+    title: 'Nhà máy Gia công CNC Đa trục & Tiện Swiss Hàng loạt',
+    cert: 'ISO 9001 • IATF 16949',
+    scale: '8.500 m² • 48 trung tâm CNC 5 trục & Swiss-Turn',
+    scope: 'Gia công hàng loạt chi tiết chính xác cho Điện tử & Ô tô FDI',
+    std: '±0.003 mm • 100% kiểm tra OES & CMM 3D',
+    output: '120.000+ chi tiết/tháng • 3 ca 24/7',
+  },
+  haiphong: {
+    tag: 'PLANT 02 // KCN TRÀNG DUỆ, HẢI PHÒNG',
+    title: 'Nhà máy Chế tạo Máy chuyên dụng & Tích hợp Robot Cell',
+    cert: 'CE • ISO 12100 • FAT/SAT',
+    scale: '6.200 m² • Cổng trục 15 tấn & Xưởng lắp ráp Turnkey',
+    scope: 'Chế tạo dây chuyền tự động hóa, trạm Robot Fanuc & băng tải',
+    std: 'Chạy thử tải 72h FAT/SAT • Tủ điện PLC Siemens/Mitsubishi',
+    output: '35+ Dây chuyền/năm • Lắp đặt toàn quốc',
+  },
+  hcm: {
+    tag: 'PLANT 03 // KCN CAO, TP. HỒ CHÍ MINH',
+    title: 'Xưởng Công nghệ cao: Đồ gá, Khuôn mẫu & Phòng sạch CMM',
+    cert: 'ISO 9001 • Cleanroom 20°C±1°C',
+    scale: '3.800 m² • 10 máy Wire EDM Sodick & Phòng đo CMM',
+    scope: 'Chế tạo đồ gá kiểm tra, khuôn dập/ép nhựa & đo chuẩn PPAP',
+    std: '±0.002 mm • Độ nhám Ra 0.15 µm • Nhiệt luyện 62 HRC',
+    output: '450+ Bộ/tháng • Giao nhanh KCN phía Nam',
+  },
+};

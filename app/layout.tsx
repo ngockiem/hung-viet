@@ -11,6 +11,15 @@ export const metadata: Metadata = {
   },
   description:
     "Công ty Cổ phần Công nghiệp Hưng Việt (Est. 2011) — Đơn vị hàng đầu trong lĩnh vực gia công cơ khí chính xác CNC, chế tạo máy theo yêu cầu và tích hợp robot tự động hóa công nghiệp.",
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "32x32" },
+      { url: "/favicon-32x32.png", type: "image/png", sizes: "32x32" },
+      { url: "/favicon.png", type: "image/png" },
+    ],
+    shortcut: ["/favicon.ico"],
+    apple: [{ url: "/favicon-32x32.png", sizes: "32x32", type: "image/png" }],
+  },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
